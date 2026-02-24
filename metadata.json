@@ -1,0 +1,5 @@
+{
+  "name": "LankaChat",
+  "description": "A modern, scalable messaging platform that uses email instead of phone numbers.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
